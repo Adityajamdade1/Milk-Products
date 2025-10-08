@@ -1,0 +1,139 @@
+.hero-carousel-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-carousel {
+  margin-bottom: 0;
+}
+
+.carousel-item-custom {
+  position: relative;
+}
+
+.carousel-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-content {
+  z-index: 2;
+  position: relative;
+}
+
+.subtitle {
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.hero-title {
+  font-family: 'Libre Baskerville', serif;
+  font-weight: 700;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-btn {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(237, 221, 94, 0.3);
+}
+
+.hero-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(237, 221, 94, 0.4);
+}
+
+/* Carousel Controls */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  width: 2rem;
+  height: 2rem;
+  background-size: 100%;
+  filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.5));
+}
+
+/* Carousel Indicators */
+.carousel-indicators {
+  bottom: 2rem;
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0 5px;
+  background-color: rgba(255,255,255,0.5);
+  border: 2px solid white;
+  transition: all 0.3s ease;
+}
+
+.carousel-indicators .active {
+  background-color: var(--secondary);
+  transform: scale(1.2);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .carousel-image {
+    height: 70vh !important;
+    min-height: 500px !important;
+  }
+  
+  .hero-title {
+    font-size: 2.5rem !important;
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+  }
+  
+  .hero-btn {
+    padding: 0.75rem 2rem !important;
+    font-size: 0.9rem;
+  }
+  
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 8%;
+  }
+  
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-image {
+    height: 60vh !important;
+    min-height: 450px !important;
+  }
+  
+  .hero-title {
+    font-size: 2rem !important;
+    margin-bottom: 2rem !important;
+  }
+  
+  .subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 1rem !important;
+  }
+}
